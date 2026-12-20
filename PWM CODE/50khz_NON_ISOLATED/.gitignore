@@ -1,0 +1,7 @@
+/build/
+/.vscode/
+/.mxproject
+/MDK-ARM/50khz_NON_ISOLATED/
+/MDK-ARM/*.uvguix.*
+/MDK-ARM/*.uvoptx
+/MDK-ARM/*.lst
